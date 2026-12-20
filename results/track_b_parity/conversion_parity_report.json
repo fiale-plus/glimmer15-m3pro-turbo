@@ -1,0 +1,130 @@
+[
+  {
+    "module": "lm_head",
+    "group_size": 128,
+    "max_abs_err_f32": 0.00077056884765625,
+    "rmse_f32": 3.998210740974173e-05,
+    "bf16_exact_frac": 0.7561970949172974,
+    "max_abs_err_bf16": 0.0078125
+  },
+  {
+    "module": "model.language_model.embed_tokens",
+    "group_size": 128,
+    "max_abs_err_f32": 0.0011501312255859375,
+    "rmse_f32": 3.878752977470867e-05,
+    "bf16_exact_frac": 0.7644444704055786,
+    "max_abs_err_bf16": 0.015625
+  },
+  {
+    "module": "model.language_model.layers.0.mlp.down_proj",
+    "group_size": 128,
+    "max_abs_err_f32": 0.0002377033233642578,
+    "rmse_f32": 4.334050117904553e-06,
+    "bf16_exact_frac": 0.7395190596580505,
+    "max_abs_err_bf16": 0.001953125
+  },
+  {
+    "module": "model.language_model.layers.0.mlp.gate_proj",
+    "group_size": 128,
+    "max_abs_err_f32": 3.36766242980957e-05,
+    "rmse_f32": 4.229720161674777e-06,
+    "bf16_exact_frac": 0.7426998615264893,
+    "max_abs_err_bf16": 0.000244140625
+  },
+  {
+    "module": "model.language_model.layers.0.mlp.up_proj",
+    "group_size": 128,
+    "max_abs_err_f32": 5.435943603515625e-05,
+    "rmse_f32": 4.1959492591558956e-06,
+    "bf16_exact_frac": 0.7422425150871277,
+    "max_abs_err_bf16": 0.00048828125
+  },
+  {
+    "module": "model.language_model.layers.0.self_attn.gate_proj",
+    "group_size": 128,
+    "max_abs_err_f32": 3.790855407714844e-05,
+    "rmse_f32": 4.210709903418319e-06,
+    "bf16_exact_frac": 0.7423847913742065,
+    "max_abs_err_bf16": 0.00048828125
+  },
+  {
+    "module": "model.language_model.layers.0.self_attn.k_proj",
+    "group_size": 128,
+    "max_abs_err_f32": 4.464387893676758e-05,
+    "rmse_f32": 4.1266216612712014e-06,
+    "bf16_exact_frac": 0.7556803822517395,
+    "max_abs_err_bf16": 0.00048828125
+  },
+  {
+    "module": "model.language_model.layers.0.self_attn.o_proj",
+    "group_size": 128,
+    "max_abs_err_f32": 8.016824722290039e-05,
+    "rmse_f32": 4.233508207107661e-06,
+    "bf16_exact_frac": 0.7381181120872498,
+    "max_abs_err_bf16": 0.0009765625
+  },
+  {
+    "module": "model.language_model.layers.0.self_attn.q_proj",
+    "group_size": 128,
+    "max_abs_err_f32": 5.817413330078125e-05,
+    "rmse_f32": 4.098094905202743e-06,
+    "bf16_exact_frac": 0.752023458480835,
+    "max_abs_err_bf16": 0.00048828125
+  },
+  {
+    "module": "model.language_model.layers.0.self_attn.v_proj",
+    "group_size": 128,
+    "max_abs_err_f32": 2.2798776626586914e-05,
+    "rmse_f32": 4.3361073949199636e-06,
+    "bf16_exact_frac": 0.7325510382652283,
+    "max_abs_err_bf16": 0.000244140625
+  },
+  {
+    "module": "model.language_model.layers.1.mlp.down_proj",
+    "group_size": 128,
+    "max_abs_err_f32": 0.00018024444580078125,
+    "rmse_f32": 4.354212251200806e-06,
+    "bf16_exact_frac": 0.736568033695221,
+    "max_abs_err_bf16": 0.001953125
+  },
+  {
+    "module": "model.language_model.layers.1.mlp.gate_proj",
+    "group_size": 128,
+    "max_abs_err_f32": 3.62396240234375e-05,
+    "rmse_f32": 4.176637958153151e-06,
+    "bf16_exact_frac": 0.7448608875274658,
+    "max_abs_err_bf16": 0.000244140625
+  },
+  {
+    "module": "model.language_model.layers.1.mlp.up_proj",
+    "group_size": 128,
+    "max_abs_err_f32": 6.204843521118164e-05,
+    "rmse_f32": 4.18568151872023e-06,
+    "bf16_exact_frac": 0.7415888905525208,
+    "max_abs_err_bf16": 0.00048828125
+  },
+  {
+    "module": "model.language_model.layers.1.self_attn.gate_proj",
+    "group_size": 128,
+    "max_abs_err_f32": 3.6597251892089844e-05,
+    "rmse_f32": 4.114849161851453e-06,
+    "bf16_exact_frac": 0.7486829161643982,
+    "max_abs_err_bf16": 0.00048828125
+  },
+  {
+    "module": "model.language_model.layers.1.self_attn.k_proj",
+    "group_size": 128,
+    "max_abs_err_f32": 2.956390380859375e-05,
+    "rmse_f32": 4.327602709963685e-06,
+    "bf16_exact_frac": 0.7469154000282288,
+    "max_abs_err_bf16": 0.00048828125
+  },
+  {
+    "module": "model.language_model.layers.1.self_attn.o_proj",
+    "group_size": 128,
+    "max_abs_err_f32": 0.00014913082122802734,
+    "rmse_f32": 4.261054073140258e-06,
+    "bf16_exact_frac": 0.7366614937782288,
+    "max_abs_err_bf16": 0.0009765625
+  }
+]

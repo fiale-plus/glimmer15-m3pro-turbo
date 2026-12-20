@@ -1,0 +1,5 @@
+This project includes src/json_mini.h attributed to the Apache-2.0-licensed fiale-plus/qwen4-m3pro-turbo project.
+
+This runtime targets Meta's Apache-2.0 Muse-Glimmer-1.5-30B-INT4 and Muse-Glimmer-1.5-30B-INT4-assistant checkpoints. Use of those checkpoints is subject to Meta's USAGE_POLICY.md.
+
+glimmer15-m3pro-turbo is an independent clean-room Metal 4 runtime. It is not affiliated with Meta or Apple.
